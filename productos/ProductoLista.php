@@ -44,5 +44,7 @@ $lista = $producto->listar();
         </tr>
         <?php } ?>
     </table>
+
+    <br><a href="ProductoInsertar.php">Volver a insertar un producto</a>
 </body>
 </html>
