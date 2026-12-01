@@ -8,6 +8,16 @@ body{
     text-align: center;
 
 }
+@media screen and (max-width: 600px) {
+    body {
+        background-image: url("imag/Fondo.jpg");
+        background-size: cover;
+    }
+
+    h1{
+        font-size: 30px;
+    }
+}
 
 h1{
     font-family: cursive;

@@ -14,3 +14,17 @@ h1{
     font-size: 50px;
     text-align: center;
 }
+@media screen and (max-width: 600px) {
+    body {
+        background-image: url("fotos/Fondo.jpg");
+        background-size: cover;
+    }
+
+    h1{
+        font-size: 30px;
+    }
+    
+.contenedor{
+    padding-top: 20px;
+}
+}
