@@ -7,10 +7,10 @@
 
     <style>
         Body{
-            background-image:url("imag/fond.jpeg");
-            backgroud-size: cover;
+            background-image:url("imag/azul.jpeg");
+            background-size: cover;
             background-position: center;
-            backgroud-repeat: no-repeat;
+            background-repeat: no-repeat;
             background-attachment: fixed;
         }
     </style>

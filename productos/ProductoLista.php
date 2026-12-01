@@ -9,10 +9,10 @@ $lista = $producto->listar();
 <head>
     <meta charset="UTF-8">
     <title>Lista de productos</title>
-    <link rel="stylesheet" href="diseno.css">
+    <link rel="stylesheet" href="styless.css">
     <style>
         table { border-collapse: collapse; }
-        th, td { border: 1px solid #333; padding: 8px; text-align: center; }
+        th, td { border: 3px solid #010101; padding: 8px; text-align: center; }
     </style>
 </head>
 <body>
@@ -44,7 +44,11 @@ $lista = $producto->listar();
         </tr>
         <?php } ?>
     </table>
+    <br>
+    <br>
 
     <br><a href="ProductoInsertar.php">Volver a insertar un producto</a>
+    <br>
+    <a href="../PrincipalVista.php">Volver al menú principal</a>
 </body>
 </html>

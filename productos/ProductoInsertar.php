@@ -13,7 +13,7 @@ $categorias = $producto->categorias();
 <head>
     <meta charset="UTF-8">
     <title><?= $id ? "Actualizar" : "Insertar" ?> producto</title>
-    <link rel="stylesheet" href="diseno.css">
+    <link rel="stylesheet" href="styless.css">
 </head>
 <body>
     <h1><?= $id ? "Actualizar" : "Insertar" ?> producto</h1>
@@ -56,5 +56,10 @@ $categorias = $producto->categorias();
 
         <button type="submit"><?= $id ? "Actualizar" : "Guardar" ?></button>
     </form>
+    <br>
+    <br>
+    <a href="ProductoLista.php">Ver lista de productos</a>
+    <br>
+    <a href="../PrincipalVista.php">Volver al menú principal</a>
 </body>
 </html>

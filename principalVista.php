@@ -12,17 +12,7 @@ if (!isset($_SESSION['id_u'])) {
 <head>
     <meta charset="UTF-8">
     <title>Menú principal</title>
-    <link rel="stylesheet" href="diseno.css">
-
-    <style>
-        Body{
-            background-image:url("imag/fond.jpeg");
-            backgroud-size: cover;
-            background-position: center;
-            backgroud-repeat: no-repeat;
-            background-attachment: fixed;
-        }
-    </style>
+    <link rel="stylesheet" href="styless.css">
 </head>
 <body>
 
@@ -45,6 +35,8 @@ if (!isset($_SESSION['id_u'])) {
 
     <h1>Productos</h1>
     <ul>
+        <br>
+        <br>
         <a href="productos/ProductoInsertar.php">Insertar</a>
         <br>
         <br>
