@@ -12,10 +12,19 @@
             background-position: center;
             background-repeat: no-repeat;
             background-attachment: fixed;
+            text-align: center;
+        }
+        .contenedor{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
         }
     </style>
 </head>
 <body>
+    <main class="contenedor">
+        <div>
     <h1>INICIO DE SESION</h1>
 
     <form action = "login.php" method = "POST">
@@ -32,6 +41,8 @@
     <button type ="submit">Iniciar Sesion</button>
 
 </form>
+</div>
+</main>
 
     
 </body>

@@ -58,8 +58,9 @@ $categorias = $producto->categorias();
     </form>
     <br>
     <br>
-    <a href="ProductoLista.php">Ver lista de productos</a>
+    <button onclick="window.location.href='ProductoLista.php'">Ver lista de productos</button>
     <br>
-    <a href="../PrincipalVista.php">Volver al menú principal</a>
+    <br>
+    <button onclick="window.location.href='../PrincipalVista.php'">Volver al menú principal</button>
 </body>
 </html>

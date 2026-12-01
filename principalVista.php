@@ -22,9 +22,10 @@ if (!isset($_SESSION['id_u'])) {
         <?php endif; ?>
 
         <span>Usuario: <?= htmlspecialchars($_SESSION['clave_u']) ?></span>
+        <button onclick="window.location.href='logout.php'">Cerrar sesión</button>
         <br>
         <br>
-        <a href="logout.php">Cerrar sesión</a>
+        <br>
     </header>
 
     <form action="subirFoto.php" method="POST" enctype="multipart/form-data">
@@ -37,10 +38,10 @@ if (!isset($_SESSION['id_u'])) {
     <ul>
         <br>
         <br>
-        <a href="productos/ProductoInsertar.php">Insertar</a>
+        <button onclick="window.location.href='productos/ProductoInsertar.php'">Insertar</button>
         <br>
         <br>
-        <a href="productos/ProductoLista.php">Mostrar</a>
+        <button onclick="window.location.href='productos/ProductoLista.php'">Mostrar</button>
     </ul>
 
 </body>

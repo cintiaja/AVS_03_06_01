@@ -13,6 +13,13 @@ $lista = $producto->listar();
     <style>
         table { border-collapse: collapse; }
         th, td { border: 3px solid #010101; padding: 8px; text-align: center; }
+
+.elemento{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+}
     </style>
 </head>
 <body>
@@ -22,6 +29,9 @@ $lista = $producto->listar();
     <?php if (isset($_GET['msg'])) { ?>
         <p><strong><?= htmlspecialchars($_GET['msg']) ?></strong></p>
     <?php } ?>
+
+    <main class="elemento">
+        <div>
 
     <table>
         <tr>
@@ -44,11 +54,14 @@ $lista = $producto->listar();
         </tr>
         <?php } ?>
     </table>
+    </div>
+    </main>
     <br>
     <br>
 
-    <br><a href="ProductoInsertar.php">Volver a insertar un producto</a>
+    <br><button onclick="window.location.href='ProductoInsertar.php'">Volver a insertar un producto</button>
     <br>
-    <a href="../PrincipalVista.php">Volver al menú principal</a>
+    <br>
+    <button onclick="window.location.href='../PrincipalVista.php'">Volver al menú principal</button>
 </body>
 </html>
